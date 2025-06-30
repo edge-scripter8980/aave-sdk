@@ -1,6 +1,6 @@
 # `@aave/graphql`
 
-This package contains [&#x60;gql.tada&#x60;](https://gql-tada.0no.co/) bindings for the Aave GraphQL API.
+This package contains [`gql.tada`](https://gql-tada.0no.co/) bindings for the Aave GraphQL API.
 
 ---
 

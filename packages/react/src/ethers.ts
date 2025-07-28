@@ -71,8 +71,7 @@ export type TransactionError = SigningError | UnexpectedError;
  *           );
  *
  *         case 'InsufficientBalanceError':
- *           console.error(`Insufficient balance: ${error.cause.required.value} required.`);
- *           break;
+ *           return errAsync(new Error(`Insufficient balance: ${error.cause.required.value} required.`));
  *        }
  *      });
  *

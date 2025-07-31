@@ -51,10 +51,7 @@ export function SupplyForm({
       chainId: reserve!.market.chain.chainId,
       market: reserve!.market.address,
       amount: {
-        erc20: {
-          currency: reserve!.underlyingToken.address,
-          value: bigDecimal(amount),
-        },
+        native: bigDecimal(amount),
       },
       sender: evmAddress(wallet.address),
     }).andThen((plan) => {
@@ -98,6 +95,7 @@ export function SupplyForm({
         <input
           name='amount'
           type='number'
+          step='0.000000000000000001'
           disabled={loading}
           style={{ width: '100%', padding: '8px' }}
           placeholder='Amount to supply (in token units)'

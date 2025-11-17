@@ -1,5 +1,16 @@
 # @aave/client
 
+## 0.9.0
+
+### Minor Changes
+
+- c97538f: exposed unbacked field on the backend and updated the sdk's schema
+
+### Patch Changes
+
+- Updated dependencies [c97538f]
+  - @aave/graphql@0.9.0
+
 ## 0.8.0
 
 ### Minor Changes
